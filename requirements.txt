@@ -1,0 +1,9 @@
+Requerimientos para ejecutar script
+
+1. para ejecutar se debe tener instalada la  pandas pyarrow para generación del archivo de salida spark
+2. importar la librería pandas
+3. ruta para colocar archivo origen
+4. ruta para dejar archivo destino
+
+
+
